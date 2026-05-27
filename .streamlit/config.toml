@@ -1,0 +1,9 @@
+[theme]
+primaryColor        = "#1B3A6B"   # deep navy — main buttons, links
+backgroundColor     = "#F8F9FA"   # off-white page background
+secondaryBackgroundColor = "#FFFFFF"  # white cards / sidebar
+textColor           = "#212529"   # near-black body text
+font                = "sans serif"
+
+[server]
+headless = true
