@@ -1,0 +1,26 @@
+competitor,service_type,price,price_min,price_max
+GlamHair Studio,hair_coloring,125000,112500,150000
+GlamHair Studio,balayage,204000,183600,244800
+GlamHair Studio,scalp_treatment,109000,98100,130800
+GlamHair Studio,mens_perm,109000,98100,130800
+GlamHair Studio,keratin,158000,142200,189600
+GlamHair Studio,korean_style,138000,124200,165600
+GlamHair Studio,premium_package,394000,354600,472800
+GlamHair Studio,damage_treatment,117000,105300,140400
+Hair Republic,hair_coloring,92000,82800,110400
+Hair Republic,balayage,167000,150300,200400
+Hair Republic,scalp_treatment,86000,77400,103200
+Hair Republic,mens_perm,86000,77400,103200
+Hair Republic,keratin,136000,122400,163200
+Hair Republic,damage_treatment,93000,83700,111600
+Scalp & Soul,scalp_treatment,118000,106200,141600
+Scalp & Soul,keratin,188000,169200,225600
+Scalp & Soul,damage_treatment,123000,110700,147600
+K-Style Lab,hair_coloring,114000,102600,136800
+K-Style Lab,balayage,194000,174600,232800
+K-Style Lab,mens_perm,96000,86400,115200
+K-Style Lab,keratin,160000,144000,192000
+K-Style Lab,korean_style,117000,105300,140400
+K-Style Lab,damage_treatment,112000,100800,134400
+Budget Trim,hair_coloring,71000,63900,85200
+Budget Trim,mens_perm,61000,54900,73200

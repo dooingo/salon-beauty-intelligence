@@ -1,0 +1,1 @@
+# Salon Trend Intelligence Package

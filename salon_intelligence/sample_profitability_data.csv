@@ -1,0 +1,9 @@
+service_type,labor_cost_pct,material_cost_pct,avg_duration_min,technician_level,monthly_fixed_cost,target_utilisation
+hair_coloring,0.3815,0.1348,90,junior,450000,0.78
+balayage,0.4438,0.0947,150,senior,380000,0.72
+scalp_treatment,0.3402,0.1735,60,specialist,420000,0.82
+mens_perm,0.3706,0.1984,120,junior,350000,0.75
+keratin,0.3199,0.2757,180,specialist,390000,0.6
+korean_style,0.4244,0.1139,120,specialist,400000,0.7
+premium_package,0.4203,0.1056,240,senior,500000,0.55
+damage_treatment,0.3523,0.2157,75,junior,320000,0.68

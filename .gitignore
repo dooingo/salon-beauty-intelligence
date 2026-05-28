@@ -9,3 +9,6 @@ data/*.json
 data/*.txt
 *.egg-info/
 .DS_Store
+salon_intelligence/outputs/
+salon_intelligence/.social_cache.db
+.claude/
